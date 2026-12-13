@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>إتمام الطلب | Keyboard</title>
+  <link rel="icon" href="assets/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@600;800&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+  <main class="checkout-page dark">
+    <div class="wrap">
+    <h1 class="sr-only">إتمام الطلب</h1>
+    <ol class="steps"><li>السلة</li><li aria-current="step">بيانات الشحن</li><li>نجاح الطلب</li></ol>
+    <div class="checkout">
+      <form class="panel" id="order">
+        <h2>بيانات الشحن</h2>
+        <label class="field">الاسم<input name="name" autocomplete="name" required minlength="2" maxlength="60"></label>
+        <div class="row2">
+          <label class="field">رقم الجوال<input name="phone" type="tel" dir="ltr" autocomplete="tel" placeholder="05xxxxxxxx" required></label>
+          <label class="field">المدينة<input name="city" autocomplete="address-level2" required minlength="2" maxlength="40"></label>
+        </div>
+        <label class="field">العنوان<textarea name="address" rows="3" autocomplete="street-address" placeholder="الحي، الشارع، رقم المبنى" required minlength="8" maxlength="300"></textarea></label>
+        <p class="note">طريقة الدفع: عند الاستلام.</p>
+        <button class="btn block enter" id="confirm">تأكيد الطلب</button>
+        <p class="form-msg" role="alert"></p>
+      </form>
+      <section class="panel summary" aria-label="ملخص الطلب">
+        <h2>طلبك</h2>
+        <div id="lines"></div>
+        <div class="total-row order-total">الإجمالي<span class="price" id="total"></span></div>
+      </section>
+    </div>
+    </div>
+  </main>
+
+  <script src="assets/js/core/utils.js"></script>
+  <script src="assets/js/core/cart.js"></script>
+  <script src="assets/js/core/layout.js"></script>
+  <script src="assets/js/pages/checkout.js"></script>
+</body>
+</html>

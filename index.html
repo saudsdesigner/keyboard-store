@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Keyboard | متجر لوحات المفاتيح</title>
+  <link rel="icon" href="assets/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@600;800&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+  <main>
+    <section class="hero dark">
+      <div class="stage" id="stage">
+        <div class="giant" aria-hidden="true"><img src="assets/img/logo.webp" alt=""></div>
+        <div class="underglow"></div>
+        <div class="float" id="float">
+          <div class="cutout"><img src="assets/img/hero.jpg" alt="لوحة مفاتيح رمادية بأزرار بيضاء"></div>
+        </div>
+        <ul>
+          <li class="pill">سويتش مغناطيسي</li>
+          <li class="pill">حجم 60%</li>
+          <li class="pill">الدفع عند الاستلام</li>
+        </ul>
+      </div>
+      <div class="wrap hero-bar">
+        <h1>اكتشف عالم لوحات المفاتيح لتجربة أكثر متعة</h1>
+        <div class="buy-card">
+          <div><p id="hero-name">لوحة مغناطيسية ستوديو</p><span class="price" id="hero-price"></span></div>
+          <button class="btn light" id="hero-add" type="button">إضافة إلى السلة</button>
+        </div>
+        <a class="btn ghost" href="#products">اكتشف جديدنا</a>
+      </div>
+    </section>
+
+    <section class="section" id="products">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>اختر حجمك</h2>
+          <p>كل ما صغر الحجم زادت مساحة الماوس على مكتبك. اختر الحجم وشوف لوحاته.</p>
+        </div>
+        <div class="sizes" id="sizes" role="group" aria-label="تصفية حسب الحجم"></div>
+        <div class="grid" id="grid" aria-live="polite"><p class="empty">جاري تحميل المنتجات…</p></div>
+      </div>
+    </section>
+
+    <section class="section xray dark" id="inside">
+      <div class="wrap xray-grid">
+        <div>
+          <h2>داخل اللوحة</h2>
+          <p class="xray-lead">فكّها طبقة طبقة. ما فيه تلامس معدني: مغناطيس في السويتش، وحساس يقرأ قربه.</p>
+          <ol class="layers" id="layers"></ol>
+        </div>
+        <div>
+          <div class="xray-scene"><div class="xray-board" id="board" aria-hidden="true"></div></div>
+          <label class="explode">فك الطبقات<input type="range" id="explode" min="0" max="100" value="100" dir="ltr"></label>
+        </div>
+      </div>
+    </section>
+
+    <section class="section typing dark" id="try">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2>جرّب الكتابة</h2>
+            <p>اكتب من لوحتك أو المس الأزرار وشوفها تضيء، ولوّنها على مزاجك.</p>
+          </div>
+          <button class="btn ghost" id="sound" type="button" aria-pressed="false">تشغيل صوت النقر</button>
+        </div>
+        <div class="ways" id="ways" role="group" aria-label="لون اللوحة"></div>
+        <div class="deck" id="deck"><div class="keys" id="keys"></div></div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="wrap">
+        <div class="bento">
+          <div class="tile say">
+            <h2>لوحات مغناطيسية، من 60% إلى الكاملة</h2>
+            <p>عن المتجر: أسعار تنافسية، وأحجام تناسب كل مكتب.</p>
+          </div>
+          <figure class="tile cat">
+            <img src="https://images2.alphacoders.com/881/thumb-1920-881045.jpg" alt="قط جالس فوق لوحة مفاتيح مضيئة" loading="lazy" referrerpolicy="no-referrer">
+            <figcaption><strong>مراقب الجودة</strong>دوامه كله فوق لوحة المفاتيح.</figcaption>
+          </figure>
+          <div class="tile switches">
+            <h3>اضغط على السويتش</h3>
+            <div class="switch-row">
+              <button class="switch" type="button" style="--c:#ff3326" aria-label="اضغط السويتش الأحمر">
+                <svg viewBox="0 0 120 120" aria-hidden="true">
+                  <g class="stem"><rect x="50" y="6" width="20" height="50" rx="3"/><rect x="36" y="20" width="48" height="12" rx="3"/></g>
+                  <path d="M30 42h60l10 34H20Z" fill="#e9eaf0"/><rect x="12" y="76" width="96" height="30" rx="8" fill="#3a3d47"/>
+                </svg>
+              </button>
+              <button class="switch" type="button" style="--c:#e0188a" aria-label="اضغط السويتش الوردي">
+                <svg viewBox="0 0 120 120" aria-hidden="true">
+                  <g class="stem"><rect x="50" y="6" width="20" height="50" rx="3"/><rect x="36" y="20" width="48" height="12" rx="3"/></g>
+                  <path d="M30 42h60l10 34H20Z" fill="#e9eaf0"/><rect x="12" y="76" width="96" height="30" rx="8" fill="#3a3d47"/>
+                </svg>
+              </button>
+              <button class="switch" type="button" style="--c:#2a4bff" aria-label="اضغط السويتش الأزرق">
+                <svg viewBox="0 0 120 120" aria-hidden="true">
+                  <g class="stem"><rect x="50" y="6" width="20" height="50" rx="3"/><rect x="36" y="20" width="48" height="12" rx="3"/></g>
+                  <path d="M30 42h60l10 34H20Z" fill="#e9eaf0"/><rect x="12" y="76" width="96" height="30" rx="8" fill="#3a3d47"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+          <div class="tile pay">
+            <i class="riyal" aria-hidden="true"></i>
+            <h3>الدفع عند الاستلام</h3>
+            <p><span id="board-count">10</span> لوحات في المتجر</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section">
+      <div class="wrap split">
+        <div>
+          <h2>عندك سؤال؟ اكتب لنا</h2>
+          <p>عن مقاس، أو طلب، أو أي شي يخص لوحتك.</p>
+        </div>
+        <form class="panel" id="contact">
+          <div class="row2">
+            <label class="field">الاسم<input name="name" autocomplete="name" required minlength="2" maxlength="60"></label>
+            <label class="field">البريد الإلكتروني<input name="email" type="email" dir="ltr" autocomplete="email" required maxlength="120"></label>
+          </div>
+          <label class="field">رسالتك<textarea name="body" rows="5" required minlength="5" maxlength="1000"></textarea></label>
+          <button class="btn block enter">إرسال الرسالة</button>
+          <p class="form-msg" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/js/core/utils.js"></script>
+  <script src="assets/js/core/cart.js"></script>
+  <script src="assets/js/core/layout.js"></script>
+  <script src="assets/js/pages/home.js"></script>
+  <script src="assets/js/pages/typing.js"></script>
+  <script src="assets/js/pages/exploded.js"></script>
+</body>
+</html>

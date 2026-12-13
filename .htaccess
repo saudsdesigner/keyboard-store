@@ -1,0 +1,6 @@
+DirectoryIndex index.html
+Options -Indexes
+
+<FilesMatch "\.md$">
+  Require all denied
+</FilesMatch>
