@@ -4,3 +4,6 @@ Options -Indexes
 <FilesMatch "\.md$">
   Require all denied
 </FilesMatch>
+
+# ملفات Git ما تنفتح من المتصفح
+RedirectMatch 404 "/\.git"
