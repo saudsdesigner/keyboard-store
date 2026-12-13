@@ -19,7 +19,7 @@ async function api(path, body) {
   };
   let res;
   try { res = await fetch("api/index.php?r=" + path.slice(1), options); }
-  catch { throw new Error("تعذّر الاتصال بالسيرفر، تأكد أن XAMPP شغّال"); }
+  catch { throw new Error("تعذّر الاتصال بالسيرفر، حاول مرة ثانية"); }
   const data = await res.json().catch(() => ({}));
   if (!res.ok) throw new Error(data.error || "صار خطأ، حاول مرة ثانية");
   return data;

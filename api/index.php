@@ -5,6 +5,7 @@ declare(strict_types=1);
 require __DIR__ . '/../app/bootstrap.php';
 
 try {
+    startSession();
     $routes = [];
     foreach (glob(__DIR__ . '/../app/routes/*.php') as $file) $routes += require $file;
 
@@ -15,5 +16,6 @@ try {
 } catch (Throwable $e) {
     error_log((string) $e);
     $mysqlDown = $e instanceof PDOException && (int) $e->getCode() === 2002;
-    send(['error' => $mysqlDown ? 'شغّل MySQL من لوحة XAMPP' : 'صار خطأ في السيرفر، حاول مرة ثانية'], 500);
+    $down = hosted() ? 'قاعدة البيانات غير متصلة حالياً' : 'شغّل MySQL من لوحة XAMPP';
+    send(['error' => $mysqlDown ? $down : 'صار خطأ في السيرفر، حاول مرة ثانية'], 500);
 }

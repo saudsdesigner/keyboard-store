@@ -43,5 +43,11 @@ keyboard-store/
 - **الطلبات والرسائل:** جداول `orders` و `order_items` و `messages`.
 - **روابط التواصل:** `SOCIAL` في `assets/js/core/layout.js`.
 
+## النشر على Vercel
+المتجر يشتغل على Vercel بإضافة `vercel-php` (ملف `vercel.json`)، وقاعدة البيانات خارجية:
+1. أضف [TiDB Cloud](https://vercel.com/marketplace/tidb-cloud) من سوق Vercel واربطه بالمشروع (الخطة المجانية، منطقة Frankfurt).
+2. التكامل يضيف متغيرات `TIDB_HOST` و `TIDB_PORT` و `TIDB_USER` و `TIDB_PASSWORD` و `TIDB_DATABASE` تلقائياً.
+3. أعد النشر. الجداول والمنتجات تنشأ من أول زيارة.
+
 ## قبل النشر على الإنترنت
 إعدادات XAMPP الافتراضية للتجربة المحلية فقط: ضع كلمة مرور لمستخدم MySQL وحدّثها في `app/db.php`، وفعّل HTTPS.

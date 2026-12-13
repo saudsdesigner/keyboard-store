@@ -2,3 +2,4 @@ storage/sessions/
 *.local.md
 *.local.sql
 .impeccable/
+.vercel/

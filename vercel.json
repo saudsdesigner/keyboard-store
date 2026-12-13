@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "regions": ["fra1"],
+  "functions": {
+    "api/index.php": { "runtime": "vercel-php@0.8.0" }
+  },
+  "routes": [
+    { "src": "/(app|database|storage)(/.*)?", "status": 404 },
+    { "src": "/(README\\.md|\\.htaccess|\\.gitignore)", "status": 404 }
+  ]
+}
